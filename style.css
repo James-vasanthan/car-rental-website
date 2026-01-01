@@ -1,0 +1,182 @@
+/* General Page Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("cars1.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: white;
+    text-align: center;
+}
+
+
+
+/* Logo / Header */
+.logo {
+    background-color: rgba(8, 8, 8, 0.7); /* semi-transparent black */
+    padding: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    border-bottom: 3px solid #010101; /* gold border */
+}
+
+/* Navigation Bar */
+nav {
+    background-color: rgba(0, 0, 0, 0.6); /* semi-transparent */
+    padding: 15px 0;
+    margin-bottom: 50px;
+}
+
+nav a {
+    color: white;
+    margin: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #000000; /* gold */
+    color: rgb(251, 250, 250);
+    border: 2px solid white;
+}
+
+/* Main Heading */
+h1 {
+    font-size: 50px;
+    text-shadow: 2px 2px 5px black;
+    margin-bottom: 20px;
+}
+
+/* Paragraph */
+p {
+    font-size: 20px;
+    text-shadow: 1px 1px 4px black;
+    margin-bottom: 30px;
+}
+
+/* Book Now Button */
+button {
+    background-color: #fded0b; /* gold */
+    color: black;
+    font-size: 20px;
+    padding: 15px 30px;
+    border: 2px solid white;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: black;
+    color: #FFD700;
+    border: 2px solid #FFD700;
+}
+/* Booking Form Styling */
+.booking-form {
+    background: rgba(0, 0, 0, 0.7);
+    width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid #FFD700;
+}
+
+.booking-form input,
+.booking-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+    font-size: 15px;
+}
+
+.booking-form button {
+    width: 100%;
+    margin-top: 10px;
+}
+/* Cars Page Layout */
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+/* Car Card */
+.car-card {
+    background: rgba(0, 0, 0, 0.75);
+    border-radius: 15px;
+    padding: 15px;
+    border: 2px solid #FFD700;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Hover Effect */
+.car-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px black;
+}
+
+/* Car Image */
+.car-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Car Title */
+.car-card h3 {
+    font-family: 'Cinzel', serif;
+    margin: 10px 0;
+}
+
+/* Price */
+.car-card p {
+    font-size: 18px;
+    color: #FFD700;
+    font-weight: bold;
+}
+
+/* Button */
+.car-card button {
+    width: 100%;
+    margin-top: 10px;
+}
+/* Offers Page Styling */
+.offers-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.offer-card {
+    background: rgba(0, 0, 0, 0.75);
+    border-radius: 15px;
+    padding: 25px;
+    border: 2px solid #FFD700;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.offer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px black;
+}
+
+.offer-card h3 {
+    font-family: 'Cinzel', serif;
+    margin-bottom: 15px;
+    color: #FFD700;
+}
+
+.offer-card p {
+    font-size: 16px;
+    color: white;
+    margin-bottom: 20px;
+}

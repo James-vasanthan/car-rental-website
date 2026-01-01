@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="logo">Hotwheels Car Rentals</h2>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="details.html">Cars</a>
+    <a href="offers.html">Offers</a>
+    <a href="contact.html">Contact</a>
+    <a href="details-form.html">Details</a>
+    <a href="booking.html">Book</a>
+</nav>
+
+<h1>Enter Your Personal Details</h1>
+
+<form class="booking-form" onsubmit="return validateForm()">
+
+    <input type="text" id="name" placeholder="Full Name" required>
+
+    <input type="tel" id="mobile" placeholder="Mobile Number" required>
+
+    <input type="number" id="days" placeholder="Number of Days" required>
+
+    <input type="number" id="people" placeholder="Number of People" required>
+
+    <textarea id="address" placeholder="Address" rows="4" required></textarea>
+
+    <button type="submit">Submit Details</button>
+
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>

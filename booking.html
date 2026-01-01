@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Car</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 class="logo">Hotwheels Car Rentals</h2>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="details.html">Cars</a>
+    <a href="offers.html">Offers</a>
+    <a href="booking.html">Book</a>
+    <a href="details-form.html">Book</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<h1>Booking Form</h1>
+
+<form class="booking-form" onsubmit="return submitBooking()">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="text" id="car" placeholder="Selected Car" required>
+    <input type="number" id="days" placeholder="Number of Days" required>
+    <button type="submit">Submit</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
